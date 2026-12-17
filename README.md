@@ -79,6 +79,31 @@ If you have any questions, feel free to post them to the
 [Translations of novelWriter](https://github.com/saga-soft/novelWriter/issues/93) issue thread.
 
 
+## Running from Source
+Download the latest source from github 
+``` git clone https://github.com/saga-soft/novelWriter.git ```
+
+
+This project uses [uv](https://docs.astral.sh/uv/) to maintain dependencies. 
+
+Download the latest version from the commandline using curl
+``` curl -LsSf https://astral.sh/uv/install.sh | sh ```
+It will install to $HOME/.local/bin
+
+In order to run
+novelWriter directly from checked out source, simply call from the root folder with:
+
+```bash
+uv run novelwriter
+```
+
+To set up a development environment with all needed dependencies, run:
+
+```bash
+uv sync
+```
+
+
 ## Licence
 
 This is Open Source software, and novelWriter is licenced under GPLv3. See the
